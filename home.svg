@@ -1,0 +1,199 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="4200" viewBox="0 0 1440 4200">
+  <defs>
+    <linearGradient id="bgGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAFAF7"/>
+      <stop offset="0.48" stop-color="#F4FBF6"/>
+      <stop offset="1" stop-color="#FFF7E8"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5BCB8A"/>
+      <stop offset="1" stop-color="#20985B"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF8F0"/>
+      <stop offset="0.58" stop-color="#D9F4E6"/>
+      <stop offset="1" stop-color="#FFF3DB"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#25573D" flood-opacity="0.14"/>
+    </filter>
+    <filter id="smallShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#1F2933" flood-opacity="0.10"/>
+    </filter>
+    <clipPath id="plateClip"><rect x="840" y="250" width="420" height="454" rx="42"/></clipPath>
+    <clipPath id="recipe1"><rect x="142" y="1270" width="340" height="230" rx="30"/></clipPath>
+    <clipPath id="recipe2"><rect x="550" y="1270" width="340" height="230" rx="30"/></clipPath>
+    <clipPath id="recipe3"><rect x="958" y="1270" width="340" height="230" rx="30"/></clipPath>
+    <style>
+      .title{font-family:'Microsoft YaHei','Noto Serif SC',serif;font-weight:800;fill:#1F2933;letter-spacing:-3px}
+      .h2{font-family:'Microsoft YaHei','Noto Serif SC',serif;font-weight:800;fill:#1F2933;letter-spacing:-2px}
+      .h3{font-family:'Microsoft YaHei','Noto Serif SC',serif;font-weight:800;fill:#1F2933}
+      .body{font-family:'Microsoft YaHei','Noto Serif SC',serif;fill:#6B7280;font-size:25px}
+      .small{font-family:'Microsoft YaHei','Noto Serif SC',serif;fill:#6B7280;font-size:19px}
+      .tiny{font-family:'Microsoft YaHei','Noto Serif SC',serif;fill:#6B7280;font-size:16px}
+      .green{fill:#20985B}
+      .white{fill:#FFFFFF}
+      .eyebrow{font-family:'Microsoft YaHei','Noto Serif SC',serif;font-weight:800;fill:#20985B;font-size:17px;letter-spacing:2px}
+      .buttonText{font-family:'Microsoft YaHei','Noto Serif SC',serif;font-weight:800;font-size:20px}
+    </style>
+  </defs>
+
+  <rect width="1440" height="4200" fill="url(#bgGlow)"/>
+  <circle cx="100" cy="120" r="250" fill="#5BCB8A" opacity="0.12"/>
+  <circle cx="1320" cy="220" r="250" fill="#F5A623" opacity="0.12"/>
+  <circle cx="1220" cy="1680" r="320" fill="#5BCB8A" opacity="0.08"/>
+
+  <g filter="url(#smallShadow)">
+    <rect x="120" y="38" width="1200" height="76" rx="38" fill="#FFFFFF" opacity="0.82"/>
+  </g>
+  <rect x="144" y="55" width="42" height="42" rx="14" fill="url(#greenGrad)"/>
+  <text x="157" y="84" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="22">H</text>
+  <text x="198" y="84" class="h3" font-size="22">HealthyMeal</text>
+  <text x="568" y="84" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="18">棣栭〉</text>
+  <text x="648" y="84" class="small">鍋ュ悍椋熻氨</text>
+  <text x="760" y="84" class="small">钀ュ吇鐞嗗康</text>
+  <text x="872" y="84" class="small">鍏充簬鎴戜滑</text>
+  <rect x="1160" y="54" width="126" height="44" rx="22" fill="#5BCB8A"/>
+  <text x="1185" y="83" class="white buttonText">寮€濮嬩綋楠?/text>
+
+  <line x1="144" y1="230" x2="184" y2="230" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="196" y="236" class="eyebrow">FRESH 路 BALANCED 路 DAILY</text>
+  <text x="140" y="340" class="title" font-size="80">鍚冨緱鍋ュ悍锛?/text>
+  <text x="140" y="430" class="title" font-size="80">涔熷彲浠ュ緢绠€鍗?/text>
+  <text x="142" y="500" class="body">绮鹃€変綆鍗°€侀珮铔嬬櫧銆佽惀鍏诲潎琛＄殑鍋ュ悍椋熻氨锛?/text>
+  <text x="142" y="540" class="body">甯綘杞绘澗寮€鍚洿娓呯埥鐨勯ギ椋熺敓娲汇€?/text>
+  <rect x="142" y="600" width="176" height="58" rx="29" fill="url(#greenGrad)" filter="url(#smallShadow)"/>
+  <text x="177" y="637" class="white buttonText">娴忚鍋ュ悍椋熻氨</text>
+  <rect x="338" y="600" width="176" height="58" rx="29" fill="#FFFFFF" opacity="0.82" stroke="#E5E7EB"/>
+  <text x="373" y="637" class="buttonText" fill="#1F2933">浜嗚В钀ュ吇鐞嗗康</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="820" y="230" width="460" height="494" rx="52" fill="#FFFFFF" opacity="0.72"/>
+  </g>
+  <image href="image/hero-salad.jpg" x="840" y="250" width="420" height="454" preserveAspectRatio="xMidYMid slice" clip-path="url(#plateClip)"/>
+  <g filter="url(#smallShadow)">
+    <rect x="780" y="318" width="168" height="78" rx="22" fill="#FFFFFF" opacity="0.9"/>
+    <text x="806" y="352" class="h3" font-size="25">420 Cal</text>
+    <text x="806" y="378" class="tiny">浣庤剛楂樿泲鐧?/text>
+    <rect x="1116" y="588" width="176" height="78" rx="22" fill="#FFFFFF" opacity="0.9"/>
+    <text x="1142" y="622" class="h3" font-size="25">25 鍒嗛挓</text>
+    <text x="1142" y="648" class="tiny">杞绘澗瀹屾垚涓€椁?/text>
+  </g>
+
+  <line x1="642" y1="875" x2="682" y2="875" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="694" y="881" class="eyebrow">WHY HEALTHYMEAL</text>
+  <text x="380" y="960" class="h2" font-size="54">涓轰粈涔堥€夋嫨鎴戜滑鐨勫仴搴烽璋憋紵</text>
+  <g filter="url(#smallShadow)">
+    <rect x="140" y="1030" width="360" height="230" rx="28" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="540" y="1030" width="360" height="230" rx="28" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="940" y="1030" width="360" height="230" rx="28" fill="#FFFFFF" opacity="0.78"/>
+  </g>
+  <rect x="174" y="1064" width="56" height="56" rx="18" fill="#EAF8F0"/>
+  <text x="190" y="1100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="20">01</text>
+  <text x="174" y="1160" class="h3" font-size="28">钀ュ吇娓呮櫚</text>
+  <text x="174" y="1202" class="small">姣忛亾鑿滈兘鏍囨敞鍏抽敭钀ュ吇鏁版嵁锛?/text>
+  <text x="174" y="1232" class="small">璁╀綘鍚冨緱鏄庣櫧銆?/text>
+  <rect x="574" y="1064" width="56" height="56" rx="18" fill="#EAF8F0"/>
+  <text x="590" y="1100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="20">02</text>
+  <text x="574" y="1160" class="h3" font-size="28">绠€鍗曟槗鍋?/text>
+  <text x="574" y="1202" class="small">椋熸潗甯歌锛屾楠ょ畝鍗曪紝</text>
+  <text x="574" y="1232" class="small">閫傚悎鏃ュ父鐢熸椿銆?/text>
+  <rect x="974" y="1064" width="56" height="56" rx="18" fill="#EAF8F0"/>
+  <text x="990" y="1100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="20">03</text>
+  <text x="974" y="1160" class="h3" font-size="28">閫傚悎鐩爣</text>
+  <text x="974" y="1202" class="small">鍑忚剛銆佸鑲屾垨淇濇寔鍋ュ悍锛?/text>
+  <text x="974" y="1232" class="small">閮借兘鎵惧埌鍚堥€傛柟妗堛€?/text>
+
+  <line x1="634" y1="1405" x2="674" y2="1405" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="686" y="1411" class="eyebrow">SELECTED RECIPES</text>
+  <text x="514" y="1490" class="h2" font-size="56">绮鹃€夊仴搴烽璋?/text>
+  <text x="506" y="1538" class="body">浠庢棭椁愬埌鏅氶锛屾壘鍒伴€傚悎浣犵殑涓€椁愩€?/text>
+  <g filter="url(#smallShadow)">
+    <rect x="142" y="1610" width="340" height="420" rx="32" fill="#FFFFFF"/>
+    <rect x="550" y="1610" width="340" height="420" rx="32" fill="#FFFFFF"/>
+    <rect x="958" y="1610" width="340" height="420" rx="32" fill="#FFFFFF"/>
+  </g>
+  <image href="image/quinoa-salad.jpg" x="142" y="1610" width="340" height="230" preserveAspectRatio="xMidYMid slice" clip-path="url(#recipe1)"/>
+  <image href="image/avocado-toast.jpg" x="550" y="1610" width="340" height="230" preserveAspectRatio="xMidYMid slice" clip-path="url(#recipe2)"/>
+  <image href="image/beef-rice.jpg" x="958" y="1610" width="340" height="230" preserveAspectRatio="xMidYMid slice" clip-path="url(#recipe3)"/>
+  <text x="172" y="1888" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="17">楂樿泲鐧?/ 浣庤剛</text>
+  <text x="172" y="1930" class="h3" font-size="27">楦¤兏鑲夎棞楹︽矙鎷?/text>
+  <text x="172" y="1970" class="small">420 Cal 路 25 鍒嗛挓</text>
+  <text x="580" y="1888" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="17">钀ュ吇鏃╅</text>
+  <text x="580" y="1930" class="h3" font-size="27">鐗涙补鏋滈浮铔嬪悙鍙?/text>
+  <text x="580" y="1970" class="small">350 Cal 路 15 鍒嗛挓</text>
+  <text x="988" y="1888" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="17">鍧囪　鍗堥</text>
+  <text x="988" y="1930" class="h3" font-size="27">鐣寗鐗涜倝绯欑背楗?/text>
+  <text x="988" y="1970" class="small">520 Cal 路 30 鍒嗛挓</text>
+  <rect x="625" y="2080" width="190" height="58" rx="29" fill="url(#greenGrad)"/>
+  <text x="665" y="2117" class="white buttonText">鏌ョ湅鏇村椋熻氨</text>
+
+  <line x1="142" y1="2280" x2="182" y2="2280" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="194" y="2286" class="eyebrow">NUTRITION MADE SIMPLE</text>
+  <text x="140" y="2370" class="h2" font-size="56">鐢ㄦ洿绠€鍗曠殑鏂瑰紡鐞嗚В钀ュ吇</text>
+  <text x="142" y="2435" class="body">鎴戜滑灏嗗鏉傜殑钀ュ吇淇℃伅杞寲涓烘竻鏅扮殑鏁版嵁灞曠ず锛?/text>
+  <text x="142" y="2475" class="body">甯姪浣犲揩閫熶簡瑙ｇ儹閲忋€佽泲鐧借川銆佺⒊姘村拰鑴傝偑姣斾緥銆?/text>
+  <text x="142" y="2535" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="22">鏌ョ湅瀹屾暣钀ュ吇鐞嗗康 鈫?/text>
+  <g filter="url(#softShadow)">
+    <rect x="850" y="2250" width="390" height="430" rx="34" fill="#FFFFFF" opacity="0.86"/>
+  </g>
+  <text x="890" y="2318" class="small">浠婃棩鎺ㄨ崘</text>
+  <text x="890" y="2356" class="h3" font-size="30">鑲夐叡鎰忛潰</text>
+  <text x="890" y="2450" class="title" font-size="76">375</text>
+  <text x="1042" y="2450" class="small">Cal</text>
+  <text x="890" y="2522" class="small">铔嬬櫧璐?/text>
+  <text x="1150" y="2522" class="h3" font-size="20">18g</text>
+  <rect x="890" y="2540" width="300" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="890" y="2540" width="198" height="10" rx="5" fill="url(#greenGrad)"/>
+  <text x="890" y="2588" class="small">纰虫按</text>
+  <text x="1150" y="2588" class="h3" font-size="20">39g</text>
+  <rect x="890" y="2606" width="300" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="890" y="2606" width="234" height="10" rx="5" fill="url(#greenGrad)"/>
+  <text x="890" y="2654" class="small">鑴傝偑</text>
+  <text x="1150" y="2654" class="h3" font-size="20">8g</text>
+  <rect x="890" y="2672" width="300" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="890" y="2672" width="102" height="10" rx="5" fill="#F5A623"/>
+
+  <line x1="624" y1="2885" x2="664" y2="2885" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="676" y="2891" class="eyebrow">START IN 3 STEPS</text>
+  <text x="464" y="2970" class="h2" font-size="56">涓夋寮€鍚仴搴烽ギ椋?/text>
+  <g filter="url(#smallShadow)">
+    <rect x="140" y="3040" width="360" height="220" rx="28" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="540" y="3040" width="360" height="220" rx="28" fill="#FFFFFF" opacity="0.78"/>
+    <rect x="940" y="3040" width="360" height="220" rx="28" fill="#FFFFFF" opacity="0.78"/>
+  </g>
+  <text x="174" y="3100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="28">01</text>
+  <text x="174" y="3160" class="h3" font-size="28">閫夋嫨鐩爣</text>
+  <text x="174" y="3204" class="small">鍑忚剛銆佸鑲屻€佹帶绯栨垨淇濇寔鍋ュ悍銆?/text>
+  <text x="574" y="3100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="28">02</text>
+  <text x="574" y="3160" class="h3" font-size="28">娴忚椋熻氨</text>
+  <text x="574" y="3204" class="small">鏍规嵁鐑噺銆佹椂闂村拰椋熸潗蹇€熺瓫閫夈€?/text>
+  <text x="974" y="3100" class="green" font-family="Microsoft YaHei" font-weight="800" font-size="28">03</text>
+  <text x="974" y="3160" class="h3" font-size="28">寮€濮嬪埗浣?/text>
+  <text x="974" y="3204" class="small">璺熼殢姝ラ瀹屾垚涓€椁愬仴搴风編椋熴€?/text>
+
+  <g filter="url(#softShadow)">
+    <rect x="140" y="3400" width="1160" height="310" rx="44" fill="#1F2933" opacity="0.92"/>
+    <rect x="140" y="3400" width="1160" height="310" rx="44" fill="#20985B" opacity="0.34"/>
+  </g>
+  <text x="190" y="3504" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="54">璁╁仴搴烽ギ椋熷彉鎴愭棩甯镐範鎯?/text>
+  <line x1="190" y1="3578" x2="1190" y2="3578" stroke="#FFFFFF" opacity="0.24"/>
+  <text x="190" y="3646" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="38">500+</text>
+  <text x="190" y="3686" fill="#FFFFFF" opacity="0.76" font-family="Microsoft YaHei" font-size="20">鍋ュ悍椋熻氨</text>
+  <text x="448" y="3646" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="38">50+</text>
+  <text x="448" y="3686" fill="#FFFFFF" opacity="0.76" font-family="Microsoft YaHei" font-size="20">钀ュ吇鎼厤鏂规</text>
+  <text x="706" y="3646" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="38">15鍒嗛挓</text>
+  <text x="706" y="3686" fill="#FFFFFF" opacity="0.76" font-family="Microsoft YaHei" font-size="20">蹇墜椁愭帹鑽?/text>
+  <text x="1000" y="3646" class="white" font-family="Microsoft YaHei" font-weight="800" font-size="38">姣忔棩鏇存柊</text>
+  <text x="1000" y="3686" fill="#FFFFFF" opacity="0.76" font-family="Microsoft YaHei" font-size="20">鍋ュ悍鐏垫劅</text>
+
+  <rect x="140" y="3830" width="1160" height="250" rx="44" fill="url(#ctaGrad)" filter="url(#smallShadow)"/>
+  <line x1="586" y1="3905" x2="626" y2="3905" stroke="#5BCB8A" stroke-width="2"/>
+  <text x="638" y="3911" class="eyebrow">BEGIN TODAY</text>
+  <text x="392" y="3982" class="h2" font-size="52">浠婂ぉ锛屽氨浠庝竴椁愬仴搴烽キ寮€濮?/text>
+  <text x="492" y="4030" class="body">娴忚绮鹃€夊仴搴烽璋憋紝鎵惧埌閫傚悎浣犵殑涓嬩竴椁愩€?/text>
+  <rect x="620" y="4058" width="200" height="58" rx="29" fill="url(#greenGrad)"/>
+  <text x="663" y="4095" class="white buttonText">寮€濮嬫祻瑙堥璋?/text>
+</svg>
+
+

@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>健康食谱 - HealthyMeal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;800&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="主导航">
+      <a class="brand" href="index.html" aria-label="HealthyMeal 首页"><span class="brand-mark">H</span><span>HealthyMeal</span></a>
+      <div class="nav-links"><a href="index.html">首页</a><a class="active" href="recipes.html">健康食谱</a><a href="nutrition.html">营养理念</a><a href="about.html">关于我们</a></div>
+      <a class="nav-cta" href="recipes.html">开始体验</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero section compact-hero">
+      <div class="page-hero-copy reveal"><span class="eyebrow">Recipe Library</span><h1>找到适合今天的一餐</h1><p>从快手早餐到均衡晚餐，精选日常可做、营养清晰、负担更轻的健康食谱。</p></div>
+      <div class="page-hero-card reveal delay-1"><strong>8 道精选</strong><span>低卡、高蛋白、均衡餐一站浏览</span></div>
+    </section>
+
+    <section class="section page-section">
+      <div class="filter-row reveal" role="group" aria-label="食谱分类筛选">
+        <button class="filter-btn active" type="button" data-filter="全部">全部</button>
+        <button class="filter-btn" type="button" data-filter="高蛋白">高蛋白</button>
+        <button class="filter-btn" type="button" data-filter="低脂">低脂</button>
+        <button class="filter-btn" type="button" data-filter="营养早餐">营养早餐</button>
+        <button class="filter-btn" type="button" data-filter="快手便当">快手便当</button>
+      </div>
+      <div class="recipe-grid full-recipe-grid">
+        <article class="recipe-card reveal delay-1" tabindex="0" role="button" data-recipe="quinoa-salad" data-categories="高蛋白,低脂" data-featured="true"><img src="image/quinoa-salad.jpg" alt="鸡胸肉藜麦沙拉"><div class="recipe-info"><span>高蛋白 / 低脂</span><h3>鸡胸肉藜麦沙拉</h3><p>420 Cal · 25 分钟</p></div></article>
+        <article class="recipe-card reveal delay-2" tabindex="0" role="button" data-recipe="avocado-toast" data-categories="营养早餐" data-featured="true"><img src="image/avocado-toast.jpg" alt="牛油果鸡蛋吐司"><div class="recipe-info"><span>营养早餐</span><h3>牛油果鸡蛋吐司</h3><p>350 Cal · 15 分钟</p></div></article>
+        <article class="recipe-card reveal delay-3" tabindex="0" role="button" data-recipe="beef-rice" data-categories="高蛋白" data-featured="true"><img src="image/beef-rice.jpg" alt="番茄牛肉糙米饭"><div class="recipe-info"><span>均衡午餐</span><h3>番茄牛肉糙米饭</h3><p>520 Cal · 30 分钟</p></div></article>
+        <article class="recipe-card reveal delay-4" tabindex="0" role="button" data-recipe="shrimp-broccoli" data-categories="低脂,快手便当,高蛋白" data-featured="true"><img src="image/shrimp-broccoli.jpg" alt="虾仁西兰花便当"><div class="recipe-info"><span>低卡便当</span><h3>虾仁西兰花便当</h3><p>390 Cal · 20 分钟</p></div></article>
+        <article class="recipe-card reveal delay-1" tabindex="0" role="button" data-recipe="yogurt-oat" data-categories="营养早餐,低脂"><img src="image/yogurt-oat.jpg" alt="酸奶莓果燕麦碗"><div class="recipe-info"><span>清爽早餐</span><h3>酸奶莓果燕麦碗</h3><p>310 Cal · 10 分钟</p></div></article>
+        <article class="recipe-card reveal delay-2" tabindex="0" role="button" data-recipe="salmon-vegetables" data-categories="高蛋白"><img src="image/salmon-vegetables.jpg" alt="香煎三文鱼蔬菜盘"><div class="recipe-info"><span>优质脂肪</span><h3>香煎三文鱼蔬菜盘</h3><p>480 Cal · 28 分钟</p></div></article>
+        <article class="recipe-card reveal delay-3" tabindex="0" role="button" data-recipe="chicken-wrap" data-categories="快手便当,低脂"><img src="image/chicken-wrap.jpg" alt="彩椒鸡肉卷"><div class="recipe-info"><span>轻食晚餐</span><h3>彩椒鸡肉卷</h3><p>360 Cal · 18 分钟</p></div></article>
+        <article class="recipe-card reveal delay-4" tabindex="0" role="button" data-recipe="pumpkin-bowl" data-categories="低脂"><img src="image/pumpkin-bowl.jpg" alt="南瓜鹰嘴豆能量碗"><div class="recipe-info"><span>膳食纤维</span><h3>南瓜鹰嘴豆能量碗</h3><p>445 Cal · 24 分钟</p></div></article>
+      </div>
+      <p class="empty-state" hidden>暂时没有符合该分类的食谱，试试其他分类吧。</p>
+      <div class="center-action reveal"><button class="btn primary more-recipes-btn" type="button" data-expanded="false">查看更多食谱</button></div>
+    </section>
+
+    <section class="cta"><div class="cta-inner reveal"><span class="eyebrow">Next Step</span><h2>想知道怎么搭配更均衡？</h2><p>了解热量、蛋白质、碳水和脂肪的基础比例，让每一餐更适合自己。</p><a class="btn primary" href="nutrition.html">查看营养理念</a></div></section>
+  </main>
+
+  <div class="recipe-modal" id="recipeModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="关闭弹窗" data-close-modal>×</button>
+      <img class="modal-image" src="" alt="">
+      <div class="modal-content">
+        <span class="modal-tag" id="modalTag"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-meta" id="modalMeta"></p>
+        <div class="modal-columns">
+          <section><h3>做法</h3><ol id="modalSteps"></ol></section>
+          <section><h3>营养说明</h3><p id="modalNutrition"></p><h3>适合人群</h3><p id="modalTarget"></p></section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><div><a class="brand" href="index.html"><span class="brand-mark">H</span><span>HealthyMeal</span></a><p>专注健康食谱与营养搭配，让健康饮食更简单。</p></div><div class="footer-links"><a href="index.html">首页</a><a href="recipes.html">健康食谱</a><a href="nutrition.html">营养理念</a><a href="about.html">关于我们</a></div><div class="footer-contact"><span>contact@healthymeal.com</span><span>© 2025 HealthyMeal. All Rights Reserved.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
